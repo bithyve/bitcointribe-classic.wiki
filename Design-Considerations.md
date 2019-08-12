@@ -10,7 +10,7 @@ Running your own BitHyve server instance is on the cards and will be designed in
 
 ### Are you forcing vendor lock in by having the Bithyve server?
 
-By [definition](https://en.wikipedia.org/wiki/Vendor_lock-in), vendor lock-in makes a customer dependent on a vendor for products and services, unable to use another vendor without substantial switching costs. The Bithyve Oracle cannot spend funds without your consent in any way and neither does Bithyve make its users dependent on Bithyve for spending their money. Hence, there is no vendor lock in by the Bithyve Oracle.
+By [definition](https://en.wikipedia.org/wiki/Vendor_lock-in), vendor lock-in makes a customer dependent on a vendor for products and services, unable to use another vendor without substantial switching costs. The Bithyve Oracle cannot spend funds without your consent in any way and neither does Bithyve make its users dependent on Bithyve for spending or withdrawing their money. Hence, there is no vendor lock in by the Bithyve Oracle.
 
 ### Recombining all secrets in one machine is a single point of failure. Isn't this a flaw?
 
