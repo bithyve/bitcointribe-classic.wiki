@@ -32,7 +32,7 @@ You pass the hash of your seed, a 2FA code and your transaction hex in order for
 
 ### Ah, so you can track my utxos and my ip. Bye.
 
-No wait, this is a flaw, which we understand and will fix in upcoming releases. Our initial release was more centred around SSS and getting feedback on it. Once we gather enough feedback, we're planning to enable tor by default on the app so we can't track the ip of the user and also add in relevant UI to enable signing the 2/3 without BH.
+No wait, this is a flaw, which we understand and will fix in upcoming releases. Our initial release was more centred around SSS and getting feedback on it. Once we gather enough feedback, we're planning to enable tor by default on the app so we can't track the ip of the user and also add in relevant UI to enable signing the 2/3 multisig without BH for advanced users.
 
 ### Okay, so this is not intended. But why not just enable signing the 2/3 address without the Oracle
 
