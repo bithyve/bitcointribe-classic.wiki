@@ -1,6 +1,6 @@
 # **Welcome to Hexa Wallet**
 ## **Introduction**
-We are in mission to improve the Bitocin self-custodial experince
+We are on a mission to improve the Bitocin self-custodial
 experience.
 ## ** Key features of current Hexa Wallet App**
 
@@ -8,7 +8,7 @@ experience.
 Just like a regular banking app, Hexa allows you the convenience of having multiple accounts within your wallet. The Checking Account is meant for day-to-day transactions. The Savings Account allows you to hodl sats and bitcoin. Additionally, the Savings Account is 2FA protected for extra security. Other accounts help you donate sats to your favourite causes, purchase sats within the wallet, etc. More accounts would be added soon.
 
 ## Donation Account
-When you add a ‘Donation Account’ on Hexa, no personal information is attached. The wallet asks you for a few details to publish and generates a ‘Donation web view’ link. You can copy this link anywhere, from your Twitter profile or your GitHub page or send it on an email. You also get an option to copy a piece of code that you can embed on your website. That’s it; now, you can start receiving donations directly in your Hexa wallet’s Donation Account.
+WNo personal information is attached whenyou add a ‘Donation Account’ on Hexa, The wallet asks you for a few details to publish and generates a ‘Donation web view’ link. You can copy this link anywhere, from your Twitter profile or your GitHub page or send it on an email. You also get an option to copy a piece of code that you can embed on your website. That’s it; now, you can start receiving donations directly in your Hexa wallet’s Donation Account.
 
 ## 2FA based multisig
 Your Savings Account is unlocking at Level backup and is protected by 2 Factor Authentication. This creates an added layer of security for sats and bitcoin that you hodl in your wallet. Also, the wallet itself is backed-up using Shamir Secret Sharing based multisig algorithm. This ensures that no single point of failure threatens your wallet’s security.
