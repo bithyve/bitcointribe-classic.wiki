@@ -1,8 +1,8 @@
-# **Welcome to Hexa Wallet**
+# **Welcome to Tribe **
 ## **Introduction**
 We are on a mission to improve the Bitocin self-custodial
 experience.
-## ** Key features of current Hexa Wallet App**
+## ** Key features of current Tibe**
 
 ## Multiple Accounts
 Just like a regular banking app, Hexa allows you the convenience of having multiple accounts within your wallet. The Checking Account is meant for day-to-day transactions. The Savings Account allows you to hodl sats and bitcoin. Additionally, the Savings Account is 2FA protected for extra security. Other accounts help you donate sats to your favourite causes, purchase sats within the wallet, etc. More accounts would be added soon.
